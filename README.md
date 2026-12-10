@@ -22,7 +22,7 @@ Hey, my name is Tim and I'm an IT support technician who's currently studying fo
   - Additionally, I completed the <a href="https://www.udemy.com/course/comptia-aplus-core-1/">TotalSem course</a> on Udemy for the ComptIA A+ exam. ✅
     - <a href="https://imgur.com/gallery/totalsem-comptia-udemy-course-I3urQvP#OiQv5Bp">Imgur link to certificate of completion.</a> 📜
   - The day before my 1201 Core 1 exam, I completed the <a href="https://www.udemy.com/course/comptia-a-core-1/">Jason Dion 1201 course</a> on Udemy. ✅
-  - In October of 2026, I completed the <a href="https://www.linkedin.com/posts/timothy-loveland_today-i-passed-my-comptia-a-1201-core-1-share-7512218452560855040-GdYO/?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7512218454058258432&highlightedUpdateType=SOCIAL_SHARE&origin=SOCIAL_SHARE&utm_source=share&utm_medium=member_desktop&rcm=ACoAADBfJU8BB9GMQwgsAlGO1r9aAmntYztzzzA">CompTIA A+ 1201 Core 1 Exam</a>. ⭐
+  - In October of 2026, I passed the <a href="https://www.linkedin.com/posts/timothy-loveland_today-i-passed-my-comptia-a-1201-core-1-share-7512218452560855040-GdYO/?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7512218454058258432&highlightedUpdateType=SOCIAL_SHARE&origin=SOCIAL_SHARE&utm_source=share&utm_medium=member_desktop&rcm=ACoAADBfJU8BB9GMQwgsAlGO1r9aAmntYztzzzA">CompTIA A+ 1201 Core 1 Exam</a>. ⭐
  
   - <b>For the 1202 Core 2 exam, I plan on taking these courses:</b>
     - <a href="https://www.codecademy.com/learn/ext-paths/220-1202-comptia-a-core-2">Codecademy's Core 2 course</a>. 🛠️
